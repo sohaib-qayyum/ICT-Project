@@ -57,13 +57,17 @@ FitZone-Gym-Website/
 
 ## Group Members
 
-1. Member 1 – [Maaz khan] Reg ##1104
-2. Member 2 – [Sohaib Qayyum] ##1061
-3. Member 3 – [Haris Akhtar]  ##1059
+1. Maaz khan — Reg. #1104
+2. Sohaib Qayyum — Reg. #1061
+3. Haris Akhtar — Reg. #1059
 
 ## Live Website
 
-GitHub Pages link will be added after deployment.
+[Visit FitZone](https://sohaib-qayyum.github.io/ICT-Project/)
+
+## Run Locally
+
+Download or clone this repository, then open `index.html` in a web browser. Keep the HTML, CSS, and image files together so the links and styles work.
 
 ## Academic Project
 
