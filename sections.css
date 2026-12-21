@@ -1,0 +1,167 @@
+/* GENERAL + SECTION CSS: controls page content and layout */
+* {
+   box-sizing: border-box;
+   }
+body {
+   margin: 0;
+   font-family: Arial, sans-serif;
+   color: #222;
+   line-height: 1.6;
+   background: #fff;
+       }
+.container {
+   width: 90%;
+    max-width: 1100px;
+     margin: auto;
+     }
+h1, h2, h3 {
+   line-height: 1.2;
+   }
+h2 {
+   margin-top: 0;
+    font-size: 30px;
+   }
+p {
+   margin-top: 8px;
+   }
+.hero {
+   min-height: 390px;
+    display: flex;
+     align-items: center;
+      color: white;
+       background: linear-gradient(90deg, #111, #333);
+       }
+.hero-content { 
+  padding-top: 55px;
+   padding-bottom: 55px;
+   }
+.hero h1 {
+   max-width: 600px;
+    font-size: 46px;
+     margin: 8px 0;
+     }
+.eyebrow {
+   color: #8bd45f;
+    font-weight: bold;
+     letter-spacing: 2px;
+     }
+.button { 
+  display: inline-block;
+   border: 0;
+   background: #78c850;
+    color: #111;
+   padding: 11px 18px;
+     text-decoration: none;
+    font-weight: bold;
+     border-radius: 4px;
+     cursor: pointer;
+         }
+.button:hover {
+   background: #65b43f;
+   }
+.section {
+   padding: 55px 0; }
+
+.section-dark { 
+  background: #202020; 
+  color: white;
+ }
+.section-light { 
+  background: #f2f2f2; }
+.section-intro {
+   margin-bottom: 25px;
+    color: #666; }
+.page-banner { 
+  background: #252525; 
+  color: white; 
+  padding: 42px 0; 
+  border-bottom: 4px solid #78c850; 
+}
+.page-banner h1 { 
+  margin: 0; 
+  font-size: 36px; 
+}
+.card-grid { 
+  display: grid; 
+  grid-template-columns: repeat(3, 1fr);
+   gap: 20px;
+   }
+.card {
+   background: #f4f4f4; 
+   padding: 22px; 
+   border-radius: 6px; 
+   border: 1px solid #ddd;
+   }
+.card h3 { 
+  margin-top: 0; 
+}
+.card img { 
+  width: 100%; 
+  height: 190px; 
+  object-fit: cover;
+   border-radius: 4px; 
+   margin-bottom: 12px;
+   }
+.split { 
+  display: grid; 
+  grid-template-columns: 1fr 1fr; 
+  gap: 35px; 
+  align-items: center; 
+}
+.feature-image { 
+  width: 100%; 
+  max-height: 340px; 
+  object-fit: cover; 
+  border-radius: 6px; }
+.trainer-card { 
+  text-align: center; }
+.trainer-card img { 
+  height: 230px; }
+.price-card ul { 
+  padding-left: 20px; 
+  min-height: 105px; }
+.price { font-size: 25px; 
+  font-weight: bold; 
+  color: #397c20; }
+.price small { font-size: 13px; 
+  color: #555; }
+.highlighted { border: 2px solid #78c850; }
+.gallery-grid { 
+  display: grid; 
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 18px;
+ }
+.gallery-grid img {
+   width: 100%; 
+   height: 270px; 
+   object-fit: cover; 
+   border-radius: 5px; 
+  }
+.contact-layout
+ { display: grid;
+   grid-template-columns: 1fr 1fr; 
+   gap: 35px; }
+
+.contact-form { 
+  display: flex;
+   flex-direction: column; 
+   gap: 9px;
+   }
+.contact-form input, .contact-form textarea { 
+  width: 100%; padding: 11px;
+   border: 1px solid #bbb;
+    border-radius: 4px; 
+    font: inherit; }
+.note {
+   color: #666; 
+   font-size: 13px;
+   }
+@media (max-width: 800px) {
+  .card-grid { grid-template-columns: repeat(2, 1fr); }
+  .split, .contact-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 550px) {
+  .hero h1 { font-size: 34px; }
+  .card-grid, .gallery-grid { grid-template-columns: 1fr; }
+  .gallery-grid img { height: 220px; }
+}

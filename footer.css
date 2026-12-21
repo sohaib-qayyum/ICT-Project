@@ -1,0 +1,13 @@
+/* FOOTER CSS: controls the bottom area of every webpage */
+.site-footer {
+     background: #171717; 
+     color: #ddd; 
+     padding: 25px 0; 
+     text-align: center;
+     }
+.site-footer p {
+     margin: 4px 0;
+     }
+.site-footer strong {
+     color: #78c850;
+     }
