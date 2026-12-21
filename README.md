@@ -57,9 +57,9 @@ FitZone-Gym-Website/
 
 ## Group Members
 
-1. Member 1 – [Maaz khan] Reg#260201104
-2. Member 2 – [Sohaib Qayyum]
-3. Member 3 – [Haris Akhtar]
+1. Member 1 – [Maaz khan] Reg ##1104
+2. Member 2 – [Sohaib Qayyum] ##1061
+3. Member 3 – [Haris Akhtar]  ##1059
 
 ## Live Website
 
